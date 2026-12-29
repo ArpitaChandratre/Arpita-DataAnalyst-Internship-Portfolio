@@ -200,9 +200,9 @@ Possible improvements include:
 
 **Area of Interest:** Data Analytics
 
-- **GitHub:** [Add your GitHub profile link]
-- **LinkedIn:** [Add your LinkedIn profile link]
-- **Email:** [Add your professional email address]
+- **GitHub:** [[Add your GitHub profile link](https://github.com/ArpitaChandratre/Arpita-DataAnalyst-Internship-Portfolio.git)]
+- **LinkedIn:** [[Add your LinkedIn profile link](https://www.linkedin.com/in/arpita-chandratre-0131ab273/)]
+- **Email:** [Add your professional email addres](arpitachandratre@gmail.com)
 
 ---
 
